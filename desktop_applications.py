@@ -10,7 +10,7 @@ ICON_PATH = "assets/icons"
 FILE_ICON_SIZE = 32
 
 
-def _guess_icon_key(file_name: str) -> str:
+def _guess_icon_key(file_name: str):
     ext = os.path.splitext(file_name)[1].lower()
     if ext in [".pdf"]:
         return "file-pdf"
@@ -29,7 +29,7 @@ def _guess_icon_key(file_name: str) -> str:
     return "file-generic"
 
 
-def _file_icon_image(key: str) -> ImageTk.PhotoImage:
+def _file_icon_image(key: str):
     if key in _FILE_ICON_CACHE:
         return _FILE_ICON_CACHE[key]
     path = os.path.join(ICON_PATH, f"{key}.png")
@@ -51,7 +51,54 @@ def get_folder_by_name(folder_name):
         if folder["name"] == folder_name:
             return folder
     return None
+def edit_file_content(file_info, window):
+    def save_content():
+        new_content = text_area.get("1.0", "end-1c")
+        file_info["content"] = new_content
+        with open('files.json', 'r') as f:
+            data = json.load(f)
+        for folder in data:
+            for f_info in folder.get("file_data", []):
+                if f_info["name"] == file_info["name"]:
+                    f_info["content"] = new_content
+                    break
+        with open('files.json', 'w') as f:
+            json.dump(data, f, indent=4)
+        edit_window.destroy()
+        refresh_folder_content(get_folder_by_name(file_info["name"].split('.')[0])["name"], window)
+    edit_window = tk.Toplevel(window)
+    edit_window.title(f"Edit: {file_info['name']}")
+    edit_window.geometry("480x340")
+    edit_window.configure(bg="#202124")
 
+    content = file_info.get("content", "")
+
+    save_btn = tk.Button(
+        edit_window,
+        text="Save",
+        font=('Ubuntu', 11, 'bold'),
+        bg="#3C4043",
+        fg="#E8EAED",
+        activebackground="#5F6368",
+        activeforeground="#FFFFFF",
+        relief="flat",
+        cursor="hand2",
+        command=save_content,
+        padx=12,
+        pady=6,
+    )
+    save_btn.pack(side="top", pady=16)
+    text_area = tk.Text(
+        edit_window,
+        wrap="word",
+        bg="#1C1D22",
+        fg="#E8EAED",
+        insertbackground="#E8EAED",
+        font=('Ubuntu', 11),
+        relief="flat",
+    )
+    text_area.pack(fill="both", expand=True, padx=16, pady=16)
+    text_area.insert("1.0", content)
 def file_window(file_name):
     window = tk.Toplevel()
     window.title(f"File: {file_name}")
@@ -78,7 +125,16 @@ def file_window(file_name):
                     fg="#E8EAED",
                     bg="#202124",
                 ).pack(side="left")
-
+                tk.Button(
+                    header,
+                    image=_file_icon_image("pencil-edit"),
+                    bg="#202124",
+                    activebackground="#202124",
+                    bd=0,
+                    relief="flat",
+                    cursor="hand2",
+                    command=lambda: edit_file_content(file_info, window),
+                ).pack(side="right", padx=16)
                 body = tk.Text(
                     window,
                     wrap="word",
@@ -94,7 +150,6 @@ def file_window(file_name):
                 body.configure(state="disabled")
                 return content
 
-    # Fallback if the file name was not found
     window.configure(bg="#202124")
     tk.Label(window, text=f"File: {file_name}", font=('Ubuntu', 14, 'bold'), bg="#202124", fg="#E8EAED").pack(pady=10)
     tk.Message(window, text="File not found.", width=380, bg="#202124", fg="#9AA0A6").pack(pady=10)

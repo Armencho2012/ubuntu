@@ -6,9 +6,7 @@ ICON_SIZE = 96
 ICON_Y = 430
 TEXT_Y = ICON_Y + 110
 
-
 def load_icon(name: str, size: int = ICON_SIZE) -> ImageTk.PhotoImage:
-    """Load, upscale, slightly sharpen, and convert an icon to a PhotoImage."""
     pil_image = Image.open(f'assets/icons/{name}.png').convert("RGBA")
     pil_image = pil_image.resize((size, size), Image.Resampling.LANCZOS)
     pil_image = ImageEnhance.Sharpness(pil_image).enhance(1.2)

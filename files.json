@@ -13,12 +13,30 @@
             "Technical_Documentation.pdf"
         ],
         "file_data": [
-            {"name": "Resume_Armen_2026.pdf", "content": "Armen Aslikyan\nSoftware Engineer\nExperience:\n- Company A: 2018-2020\n- Company B: 2020-2024\nSkills:\n- Python, Java, C++\n- Machine Learning, Data Analysis\nEducation:\n- B.Sc. in Computer Science, University X"},
-            {"name": "Q1_Project_Proposal.docx", "content": "None"},
-            {"name": "Meeting_Notes_Jan2026.txt", "content": "Meeting Agenda:\n- Q1 Planning\n- Budget Review\n- Team Goals\n- Action Items"},
-            {"name": "Client_Requirements.pdf", "content": "None"},
-            {"name": "Budget_Analysis.xlsx", "content": "None"},
-            {"name": "Technical_Documentation.pdf", "content": "None"}
+            {
+                "name": "Resume_Armen_2026.pdf",
+                "content": "Armen Aslikyan\nSoftware Engineer\nExperience:\n- Company A: 2018-2020\n- Company B: 2020-2024\nSkills:\n- Python, Java, C++\n- Machine Learning, Data Analysis\nEducation:\n- B.Sc. in Computer Science, University X"
+            },
+            {
+                "name": "Q1_Project_Proposal.docx",
+                "content": "None"
+            },
+            {
+                "name": "Meeting_Notes_Jan2026.txt",
+                "content": "Meeting Agenda:\n- Q1 Planning\n- Budget Review\n- Team Goals\n- Action Items"
+            },
+            {
+                "name": "Client_Requirements.pdf",
+                "content": "None"
+            },
+            {
+                "name": "Budget_Analysis.xlsx",
+                "content": "None"
+            },
+            {
+                "name": "Technical_Documentation.pdf",
+                "content": "None"
+            }
         ]
     },
     {
@@ -32,9 +50,18 @@
             "Invoice_2026-001.pdf"
         ],
         "file_data": [
-            {"name": "Software_Installation_Guide.pdf", "content": "None"},
-            {"name": "Monthly_Report_Template.docx", "content": "None"},
-            {"name": "Invoice_2026-001.pdf", "content": "None"}
+            {
+                "name": "Software_Installation_Guide.pdf",
+                "content": "None"
+            },
+            {
+                "name": "Monthly_Report_Template.docx",
+                "content": "None"
+            },
+            {
+                "name": "Invoice_2026-001.pdf",
+                "content": "None"
+            }
         ]
     },
     {
@@ -45,12 +72,26 @@
         "content": [
             "Focus_Playlist.mp3",
             "Presentation_Background.wav",
-            "Professional_Ambience.flac"
+            "Professional_Ambience.flac",
+            "me.txt"
         ],
         "file_data": [
-            {"name": "Focus_Playlist.mp3", "content": "None"},
-            {"name": "Presentation_Background.wav", "content": "None"},
-            {"name": "Professional_Ambience.flac", "content": "None"}
+            {
+                "name": "Focus_Playlist.mp3",
+                "content": "None"
+            },
+            {
+                "name": "Presentation_Background.wav",
+                "content": "None"
+            },
+            {
+                "name": "Professional_Ambience.flac",
+                "content": "None"
+            },
+            {
+                "name": "me.txt",
+                "content": "No content available."
+            }
         ]
     },
     {
@@ -65,10 +106,22 @@
             "Team_Photo_2026.jpg"
         ],
         "file_data": [
-            {"name": "Company_Logo.png", "content": "None"},
-            {"name": "Desktop_Wallpaper.jpg", "content": "None"},
-            {"name": "Product_Mockup.png", "content": "None"},
-            {"name": "Team_Photo_2026.jpg", "content": "None"}
+            {
+                "name": "Company_Logo.png",
+                "content": "None"
+            },
+            {
+                "name": "Desktop_Wallpaper.jpg",
+                "content": "None"
+            },
+            {
+                "name": "Product_Mockup.png",
+                "content": "None"
+            },
+            {
+                "name": "Team_Photo_2026.jpg",
+                "content": "None"
+            }
         ]
     },
     {
@@ -82,9 +135,18 @@
             "Webinar_Recording.mp4"
         ],
         "file_data": [
-            {"name": "Training_Module_01.mp4", "content": "None"},
-            {"name": "Product_Demo.mov", "content": "None"},
-            {"name": "Webinar_Recording.mp4", "content": "None"}
+            {
+                "name": "Training_Module_01.mp4",
+                "content": "None"
+            },
+            {
+                "name": "Product_Demo.mov",
+                "content": "None"
+            },
+            {
+                "name": "Webinar_Recording.mp4",
+                "content": "None"
+            }
         ]
     },
     {
@@ -97,8 +159,14 @@
             "Quick_Notes.txt"
         ],
         "file_data": [
-            {"name": "Current_Projects.lnk", "content": "None"},
-            {"name": "Quick_Notes.txt", "content": "Important Tasks:\n1. Finish Q1 report\n2. Review code changes\n3. Schedule team meeting\n4. Update documentation"}
+            {
+                "name": "Current_Projects.lnk",
+                "content": "None"
+            },
+            {
+                "name": "Quick_Notes.txt",
+                "content": "Important Tasks:\n1. Finish Q1 report\n2. Review code changes\n3. Schedule team meeting\n4. Update documentation"
+            }
         ]
     }
 ]
